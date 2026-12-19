@@ -267,16 +267,18 @@ const I18N = {
         faq_q5: "Czy sygnały są dokładne?",
         faq_a5: "Sygnały są agregowane z wielu rynków dla większej stabilności.",
 
-        cp_title_fiat: "Waluty",
+        cp_tab_all: "Wszystkie",
+        cp_tab_forex: "Forex",
+        cp_tab_crypto: "Krypto",
+        cp_tab_otc: "OTC",
+        cp_title_all: "Wszystkie",
+        cp_title_fiat: "Forex",
         cp_title_crypto: "Krypto",
-        cp_title_commod: "Towary",
-        cp_title_stocks: "Akcje",
-        cp_title_docs: "Indeksy",
+        cp_title_otc: "OTC",
         cp_title_fav: "Ulubione",
         cp_title_search: "Szukaj",
         cp_search_ph: "Szukaj",
         cp_fav_only_title: "Tylko ulubione",
-        cp_head_market: "Rynek",
         cp_empty: "Nic nie znaleziono",
 
         ex_title: "Czas wygaśnięcia",
@@ -292,8 +294,6 @@ const I18N = {
         vip_hero_sub: "VIP odblokowuje zaawansowany model i priorytetowe sygnały.",
         vip_compare_free: "Podstawowy",
         vip_compare_vip: "VIP",
-        vip_free_list: [],
-        vip_paid_list: [],
         vip_h3: "Co daje VIP",
         vip_feat_1_t: "+ do 12% ↑ dokładności",
         vip_feat_1_s: "dzięki ansamblom.",
@@ -366,16 +366,18 @@ const I18N = {
         faq_q5: "Are signals accurate?",
         faq_a5: "Signals are aggregated across many markets and venues to increase robustness.",
 
-        cp_title_fiat: "Currencies",
+        cp_tab_all: "All",
+        cp_tab_forex: "Forex",
+        cp_tab_crypto: "Crypto",
+        cp_tab_otc: "OTC",
+        cp_title_all: "All",
+        cp_title_fiat: "Forex",
         cp_title_crypto: "Crypto",
-        cp_title_commod: "Commodities",
-        cp_title_stocks: "Stocks",
-        cp_title_docs: "Indices",
+        cp_title_otc: "OTC",
         cp_title_fav: "Favorites",
         cp_title_search: "Search",
         cp_search_ph: "Search",
         cp_fav_only_title: "Favorites only",
-        cp_head_market: "Market",
         cp_empty: "Nothing found",
 
         ex_title: "Expiry time",
@@ -391,8 +393,6 @@ const I18N = {
         vip_hero_sub: "VIP unlocks advanced model, priority signals and risk tools.",
         vip_compare_free: "Basic",
         vip_compare_vip: "VIP",
-        vip_free_list: [],
-        vip_paid_list: [],
         vip_h3: "What VIP gives",
         vip_feat_1_t: "+ up to 12% ↑ accuracy",
         vip_feat_1_s: "via ensembles & probability calibration.",
@@ -465,16 +465,18 @@ const I18N = {
         faq_q5: "Чи точні сигнали?",
         faq_a5: "Сигнали агрегуються з багатьох ринків для підвищення стабільності.",
 
-        cp_title_fiat: "Валюти",
+        cp_tab_all: "Усі",
+        cp_tab_forex: "Форекс",
+        cp_tab_crypto: "Крипто",
+        cp_tab_otc: "OTC",
+        cp_title_all: "Усі",
+        cp_title_fiat: "Форекс",
         cp_title_crypto: "Крипто",
-        cp_title_commod: "Товари",
-        cp_title_stocks: "Акції",
-        cp_title_docs: "Індекси",
+        cp_title_otc: "OTC",
         cp_title_fav: "Улюблені",
         cp_title_search: "Пошук",
         cp_search_ph: "Пошук",
         cp_fav_only_title: "Тільки улюблені",
-        cp_head_market: "Ринок",
         cp_empty: "Нічого не знайдено",
 
         ex_title: "Час експірації",
@@ -490,8 +492,6 @@ const I18N = {
         vip_hero_sub: "VIP відкриває розширену модель, пріоритетні сигнали та інструменти ризику.",
         vip_compare_free: "Базовий",
         vip_compare_vip: "VIP",
-        vip_free_list: [],
-        vip_paid_list: [],
         vip_h3: "Що дає VIP",
         vip_feat_1_t: "+ до 12% ↑ точності",
         vip_feat_1_s: "завдяки ансамблям та калібруванню ймовірностей.",
@@ -564,16 +564,18 @@ const I18N = {
         faq_q5: "Точны ли сигналы?",
         faq_a5: "Сигналы агрегируются с многих рынков для повышения стабильности.",
 
-        cp_title_fiat: "Валюты",
+        cp_tab_all: "Все",
+        cp_tab_forex: "Форекс",
+        cp_tab_crypto: "Крипто",
+        cp_tab_otc: "OTC",
+        cp_title_all: "Все",
+        cp_title_fiat: "Форекс",
         cp_title_crypto: "Крипто",
-        cp_title_commod: "Товары",
-        cp_title_stocks: "Акции",
-        cp_title_docs: "Индексы",
+        cp_title_otc: "OTC",
         cp_title_fav: "Избранные",
         cp_title_search: "Поиск",
         cp_search_ph: "Поиск",
         cp_fav_only_title: "Только избранные",
-        cp_head_market: "Рынок",
         cp_empty: "Ничего не найдено",
 
         ex_title: "Время экспирации",
@@ -589,8 +591,6 @@ const I18N = {
         vip_hero_sub: "VIP открывает расширенную модель, приоритетные сигналы и инструменты риска.",
         vip_compare_free: "Базовый",
         vip_compare_vip: "VIP",
-        vip_free_list: [],
-        vip_paid_list: [],
         vip_h3: "Что даёт VIP",
         vip_feat_1_t: "+ до 12% ↑ точности",
         vip_feat_1_s: "за счёт ансамблей и калибровки вероятностей.",
@@ -696,15 +696,11 @@ function applyI18nToDOM() {
         }
     });
 
-    const cpTabs = document.querySelectorAll("#cpTabs .cp-tab");
-    const tabMap = ["cp_title_fiat","cp_title_crypto","cp_title_commod","cp_title_stocks","cp_title_docs"];
-    cpTabs.forEach((btn, i)=>{ btn.title = t(tabMap[i]); });
+    // pair popup labels
     document.getElementById("cpSearch")?.setAttribute("placeholder", t("cp_search_ph"));
     document.getElementById("cpFavOnly")?.setAttribute("title", t("cp_fav_only_title"));
-    document.getElementById("cpLeftTitle")?.replaceChildren(t("cp_title_fiat"));
 
     document.querySelector("#exPopup .ex-title")?.replaceChildren(t("ex_title"));
-
     document.querySelector("#mdPopup .md-title")?.replaceChildren(t("md_title"));
 
     document.getElementById("vipTitle")?.replaceChildren(t("vip_sheet_title"));
@@ -715,7 +711,7 @@ function applyI18nToDOM() {
     const vipCards = document.querySelectorAll(".vip-card-title");
     if (vipCards[0]) vipCards[0].textContent = t("vip_compare_free");
     if (vipCards[1]) vipCards[1].textContent = t("vip_compare_vip");
-    
+
     document.querySelector(".vip-h3")?.replaceChildren(t("vip_h3"));
     const feats = document.querySelectorAll(".vip-feature");
     const ft = ["vip_feat_1_t","vip_feat_2_t","vip_feat_3_t","vip_feat_4_t"];
@@ -726,6 +722,11 @@ function applyI18nToDOM() {
     });
     document.querySelector(".vip-how h4")?.replaceChildren(t("vip_how_h4"));
     document.querySelector(".vip-how .vip-how-text")?.replaceChildren(t("vip_how_p"));
+
+    // rerender pair popup tabs so titles update
+    if (window.CurrencyPairPopup && window.CurrencyPairPopup.renderTabs) {
+        window.CurrencyPairPopup.renderTabs();
+    }
 }
 
 function i18nFormatDirection(isBuy){ return isBuy ? t("dir_buy") : t("dir_sell"); }
@@ -822,206 +823,84 @@ restoreResult();
 ensureDefaultModel();
 
 // ===============================
-// Currency Pair Popup
+// Currency Pair Popup (ComfortTrade list)
 // ===============================
 (function(){
-    const DATA = {
-        fiat: [
-            {id:"AUD_CAD_OTC",name:"AUD/CAD OTC",market:"OTC"},
-            {id:"EUR_CHF_OTC",name:"EUR/CHF OTC",market:"OTC"},
-            {id:"EUR_USD_OTC",name:"EUR/USD OTC",market:"OTC"},
-            {id:"GBP_AUD_OTC",name:"GBP/AUD OTC",market:"OTC"},
-            {id:"LBP_USD_OTC",name:"LBP/USD OTC",market:"OTC"},
-            {id:"NZD_JPY_OTC",name:"NZD/JPY OTC",market:"OTC"},
-            {id:"OMR_CNY_OTC",name:"OMR/CNY OTC",market:"OTC"},
-            {id:"USD_BDT_OTC",name:"USD/BDT OTC",market:"OTC"},
-            {id:"USD_CNH_OTC",name:"USD/CNH OTC",market:"OTC"},
-            {id:"USD_COP_OTC",name:"USD/COP OTC",market:"OTC"},
-            {id:"USD_IDR_OTC",name:"USD/IDR OTC",market:"OTC"},
-            {id:"USD_INR_OTC",name:"USD/INR OTC",market:"OTC"},
-            {id:"USD_PHP_OTC",name:"USD/PHP OTC",market:"OTC"},
-            {id:"USD_VND_OTC",name:"USD/VND OTC",market:"OTC"},
-            {id:"ZAR_USD_OTC",name:"ZAR/USD OTC",market:"OTC"},
-            {id:"EUR_HUF_OTC",name:"EUR/HUF OTC",market:"OTC"},
-            {id:"EUR_USD",name:"EUR/USD",market:""},
-            {id:"NGN_USD_OTC",name:"NGN/USD OTC",market:"OTC"},
-            {id:"USD_CLP_OTC",name:"USD/CLP OTC",market:"OTC"},
-            {id:"AUD_USD_OTC",name:"AUD/USD OTC",market:"OTC"},
-            {id:"EUR_NZD_OTC",name:"EUR/NZD OTC",market:"OTC"},
-            {id:"YER_USD_OTC",name:"YER/USD OTC",market:"OTC"},
-            {id:"AED_CNY_OTC",name:"AED/CNY OTC",market:"OTC"},
-            {id:"AUD_USD",name:"AUD/USD",market:""},
-            {id:"GBP_CAD",name:"GBP/CAD",market:""},
-            {id:"USD_EGP_OTC",name:"USD/EGP OTC",market:"OTC"},
-            {id:"AUD_CAD",name:"AUD/CAD",market:""},
-            {id:"CAD_CHF",name:"CAD/CHF",market:""},
-            {id:"EUR_CAD",name:"EUR/CAD",market:""},
-            {id:"EUR_CHF",name:"EUR/CHF",market:""},
-            {id:"EUR_GBP_OTC",name:"EUR/GBP OTC",market:"OTC"},
-            {id:"GBP_USD",name:"GBP/USD",market:""},
-            {id:"USD_JPY",name:"USD/JPY",market:""},
-            {id:"EUR_JPY_OTC",name:"EUR/JPY OTC",market:"OTC"},
-            {id:"AUD_CHF",name:"AUD/CHF",market:""},
-            {id:"AUD_JPY_OTC",name:"AUD/JPY OTC",market:"OTC"},
-            {id:"GBP_JPY",name:"GBP/JPY",market:""},
-            {id:"GBP_USD_OTC",name:"GBP/USD OTC",market:"OTC"},
-            {id:"USD_SGD_OTC",name:"USD/SGD OTC",market:"OTC"},
-            {id:"EUR_TRY_OTC",name:"EUR/TRY OTC",market:"OTC"},
-            {id:"USD_MXN_OTC",name:"USD/MXN OTC",market:"OTC"},
-            {id:"CHF_JPY",name:"CHF/JPY",market:""},
-            {id:"UAH_USD_OTC",name:"UAH/USD OTC",market:"OTC"},
-            {id:"GBP_AUD",name:"GBP/AUD",market:""},
-            {id:"JOD_CNY_OTC",name:"JOD/CNY OTC",market:"OTC"},
-            {id:"EUR_AUD",name:"EUR/AUD",market:""},
-            {id:"CAD_CHF_OTC",name:"CAD/CHF OTC",market:"OTC"},
-            {id:"CAD_JPY",name:"CAD/JPY",market:""},
-            {id:"EUR_RUB_OTC",name:"EUR/RUB OTC",market:"OTC"},
-            {id:"QAR_CNY_OTC",name:"QAR/CNY OTC",market:"OTC"},
-            {id:"USD_DZD_OTC",name:"USD/DZD OTC",market:"OTC"},
-            {id:"USD_CHF_OTC",name:"USD/CHF OTC",market:"OTC"},
-            {id:"CHF_NOK_OTC",name:"CHF/NOK OTC",market:"OTC"},
-            {id:"GBP_JPY_OTC",name:"GBP/JPY OTC",market:"OTC"},
-            {id:"AUD_NZD_OTC",name:"AUD/NZD OTC",market:"OTC"},
-            {id:"USD_BRL_OTC",name:"USD/BRL OTC",market:"OTC"},
-            {id:"USD_ARS_OTC",name:"USD/ARS OTC",market:"OTC"},
-            {id:"AUD_CHF_OTC",name:"AUD/CHF OTC",market:"OTC"},
-            {id:"SAR_CNY_OTC",name:"SAR/CNY OTC",market:"OTC"},
-            {id:"CHF_JPY_OTC",name:"CHF/JPY OTC",market:"OTC"},
-            {id:"USD_CHF",name:"USD/CHF",market:""},
-            {id:"EUR_JPY",name:"EUR/JPY",market:""},
-            {id:"MAD_USD_OTC",name:"MAD/USD OTC",market:"OTC"},
-            {id:"NZD_USD_OTC",name:"NZD/USD OTC",market:"OTC"},
-            {id:"AUD_JPY",name:"AUD/JPY",market:""},
-            {id:"USD_JPY_OTC",name:"USD/JPY OTC",market:"OTC"},
-            {id:"USD_MYR_OTC",name:"USD/MYR OTC",market:"OTC"},
-            {id:"EUR_GBP",name:"EUR/GBP",market:""},
-            {id:"KES_USD_OTC",name:"KES/USD OTC",market:"OTC"},
-            {id:"USD_RUB_OTC",name:"USD/RUB OTC",market:"OTC"},
-            {id:"BHD_CNY_OTC",name:"BHD/CNY OTC",market:"OTC"},
-            {id:"USD_CAD",name:"USD/CAD",market:""},
-            {id:"USD_PKR_OTC",name:"USD/PKR OTC",market:"OTC"},
-            {id:"USD_THB_OTC",name:"USD/THB OTC",market:"OTC"},
-            {id:"GBP_CHF",name:"GBP/CHF",market:""},
-            {id:"TND_USD_OTC",name:"TND/USD OTC",market:"OTC"},
-            {id:"CAD_JPY_OTC",name:"CAD/JPY OTC",market:"OTC"},
-            {id:"USD_CAD_OTC",name:"USD/CAD OTC",market:"OTC"}
-        ],
-        crypto: [
-            {id:"Avalanche_OTC",name:"Avalanche OTC",market:"OTC"},
-            {id:"Bitcoin_ETF_OTC",name:"Bitcoin ETF OTC",market:"OTC"},
-            {id:"BNB_OTC",name:"BNB OTC",market:"OTC"},
-            {id:"Bitcoin_OTC",name:"Bitcoin OTC",market:"OTC"},
-            {id:"Dogecoin_OTC",name:"Dogecoin OTC",market:"OTC"},
-            {id:"Solana_OTC",name:"Solana OTC",market:"OTC"},
-            {id:"TRON_OTC",name:"TRON OTC",market:"OTC"},
-            {id:"Polkadot_OTC",name:"Polkadot OTC",market:"OTC"},
-            {id:"Cardano_OTC",name:"Cardano OTC",market:"OTC"},
-            {id:"Polygon_OTC",name:"Polygon OTC",market:"OTC"},
-            {id:"Ethereum_OTC",name:"Ethereum OTC",market:"OTC"},
-            {id:"Litecoin_OTC",name:"Litecoin OTC",market:"OTC"},
-            {id:"Toncoin_OTC",name:"Toncoin OTC",market:"OTC"},
-            {id:"Chainlink_OTC",name:"Chainlink OTC",market:"OTC"},
-            {id:"Bitcoin",name:"Bitcoin",market:""},
-            {id:"Ethereum",name:"Ethereum",market:""},
-            {id:"Dash",name:"Dash",market:""},
-            {id:"BCH_EUR",name:"BCH/EUR",market:""},
-            {id:"BCH_GBP",name:"BCH/GBP",market:""},
-            {id:"BCH_JPY",name:"BCH/JPY",market:""},
-            {id:"BTC_GBP",name:"BTC/GBP",market:""},
-            {id:"BTC_JPY",name:"BTC/JPY",market:""},
-            {id:"Chainlink",name:"Chainlink",market:""}
-        ],
-        commod: [
-            {id:"Brent_Oil_OTC",name:"Brent Oil OTC",market:"OTC"},
-            {id:"WTI_Crude_Oil_OTC",name:"WTI Crude Oil OTC",market:"OTC"},
-            {id:"Silver_OTC",name:"Silver OTC",market:"OTC"},
-            {id:"Gold_OTC",name:"Gold OTC",market:"OTC"},
-            {id:"Natural_Gas_OTC",name:"Natural Gas OTC",market:"OTC"},
-            {id:"Palladium_spot_OTC",name:"Palladium spot OTC",market:"OTC"},
-            {id:"Platinum_spot_OTC",name:"Platinum spot OTC",market:"OTC"},
-            {id:"Brent_Oil",name:"Brent Oil",market:""},
-            {id:"WTI_Crude_Oil",name:"WTI Crude Oil",market:""},
-            {id:"XAG_EUR",name:"XAG/EUR",market:""},
-            {id:"Silver",name:"Silver",market:""},
-            {id:"XAU_EUR",name:"XAU/EUR",market:""},
-            {id:"Gold",name:"Gold",market:""},
-            {id:"Natural_Gas",name:"Natural Gas",market:""},
-            {id:"Palladium_spot",name:"Palladium spot",market:""},
-            {id:"Platinum_spot",name:"Platinum spot",market:""}
-        ],
-        stocks: [
-            {id:"American_Express_OTC",name:"American Express OTC",market:"OTC"},
-            {id:"Microsoft_OTC",name:"Microsoft OTC",market:"OTC"},
-            {id:"Amazon_OTC",name:"Amazon OTC",market:"OTC"},
-            {id:"FedEx_OTC",name:"FedEx OTC",market:"OTC"},
-            {id:"Intel_OTC",name:"Intel OTC",market:"OTC"},
-            {id:"FACEBOOK_INC_OTC",name:"FACEBOOK INC OTC",market:"OTC"},
-            {id:"GameStop_Corp_OTC",name:"GameStop Corp OTC",market:"OTC"},
-            {id:"Marathon_Digital_Holdings_OTC",name:"Marathon Digital Holdings OTC",market:"OTC"},
-            {id:"Johnson_Johnson_OTC",name:"Johnson & Johnson OTC",market:"OTC"},
-            {id:"McDonalds_OTC",name:"McDonald's OTC",market:"OTC"},
-            {id:"Apple_OTC",name:"Apple OTC",market:"OTC"},
-            {id:"Citigroup_Inc_OTC",name:"Citigroup Inc OTC",market:"OTC"},
-            {id:"Tesla_OTC",name:"Tesla OTC",market:"OTC"},
-            {id:"AMD_OTC",name:"Advanced Micro Devices OTC",market:"OTC"},
-            {id:"ExxonMobil_OTC",name:"ExxonMobil OTC",market:"OTC"},
-            {id:"Palantir_Technologies_OTC",name:"Palantir Technologies OTC",market:"OTC"},
-            {id:"Alibaba_OTC",name:"Alibaba OTC",market:"OTC"},
-            {id:"VISA_OTC",name:"VISA OTC",market:"OTC"},
-            {id:"Boeing_Company_OTC",name:"Boeing Company OTC",market:"OTC"},
-            {id:"Pfizer_Inc_OTC",name:"Pfizer Inc OTC",market:"OTC"},
-            {id:"Netflix_OTC",name:"Netflix OTC",market:"OTC"},
-            {id:"VIX_OTC",name:"VIX OTC",market:"OTC"},
-            {id:"Cisco_OTC",name:"Cisco OTC",market:"OTC"},
-            {id:"Coinbase_Global_OTC",name:"Coinbase Global OTC",market:"OTC"},
-            {id:"Apple",name:"Apple",market:""},
-            {id:"American_Express",name:"American Express",market:""},
-            {id:"Boeing_Company",name:"Boeing Company",market:""},
-            {id:"FACEBOOK_INC",name:"FACEBOOK INC",market:""},
-            {id:"Johnson_Johnson",name:"Johnson & Johnson",market:""},
-            {id:"JPMorgan",name:"JPMorgan Chase & Co",market:""},
-            {id:"McDonalds",name:"McDonald's",market:""},
-            {id:"Microsoft",name:"Microsoft",market:""},
-            {id:"Pfizer_Inc",name:"Pfizer Inc",market:""},
-            {id:"Tesla",name:"Tesla",market:""},
-            {id:"Alibaba",name:"Alibaba",market:""},
-            {id:"Citigroup_Inc",name:"Citigroup Inc",market:""},
-            {id:"Netflix",name:"Netflix",market:""},
-            {id:"Cisco",name:"Cisco",market:""},
-            {id:"ExxonMobil",name:"ExxonMobil",market:""},
-            {id:"Intel",name:"Intel",market:""}
-        ],
-        docs: [
-            {id:"AUS_200_OTC",name:"AUS 200 OTC",market:"OTC"},
-            {id:"100GBP_OTC",name:"100GBP OTC",market:"OTC"},
-            {id:"CAC_40",name:"CAC 40",market:""},
-            {id:"D30EUR_OTC",name:"D30EUR OTC",market:"OTC"},
-            {id:"E35EUR",name:"E35EUR",market:""},
-            {id:"E35EUR_OTC",name:"E35EUR OTC",market:"OTC"},
-            {id:"E50EUR_OTC",name:"E50EUR OTC",market:"OTC"},
-            {id:"F40EUR_OTC",name:"F40EUR OTC",market:"OTC"},
-            {id:"US100",name:"US100",market:""},
-            {id:"SMI_20",name:"SMI 20",market:""},
-            {id:"SP500",name:"SP500",market:""},
-            {id:"SP500_OTC",name:"SP500 OTC",market:"OTC"},
-            {id:"100GBP",name:"100GBP",market:""},
-            {id:"AEX_25",name:"AEX 25",market:""},
-            {id:"D30_EUR",name:"D30/EUR",market:""},
-            {id:"DJI30",name:"DJI30",market:""},
-            {id:"DJI30_OTC",name:"DJI30 OTC",market:"OTC"},
-            {id:"E50_EUR",name:"E50/EUR",market:""},
-            {id:"F40_EUR",name:"F40/EUR",market:""},
-            {id:"HONG_KONG_33",name:"HONG KONG 33",market:""},
-            {id:"JPN225",name:"JPN225",market:""},
-            {id:"JPN225_OTC",name:"JPN225 OTC",market:"OTC"},
-            {id:"US100_OTC",name:"US100 OTC",market:"OTC"},
-            {id:"AUS_200",name:"AUS 200",market:""}
-        ]
-    };
+    // Формат: { id, name, type: "OTC"|"REAL", cat: "forex"|"crypto"|"index" }
+    const ASSETS = [
+        // ===== FOREX OTC =====
+        {id:"EURUSD_OTC", name:"EUR/USD OTC", type:"OTC", cat:"forex"},
+        {id:"GBPUSD_OTC", name:"GBP/USD OTC", type:"OTC", cat:"forex"},
+        {id:"USDJPY_OTC", name:"USD/JPY OTC", type:"OTC", cat:"forex"},
+        {id:"AUDUSD_OTC", name:"AUD/USD OTC", type:"OTC", cat:"forex"},
+        {id:"USDCAD_OTC", name:"USD/CAD OTC", type:"OTC", cat:"forex"},
+        {id:"USDCHF_OTC", name:"USD/CHF OTC", type:"OTC", cat:"forex"},
+        {id:"AUDCAD_OTC", name:"AUD/CAD OTC", type:"OTC", cat:"forex"},
+        {id:"AUDCHF_OTC", name:"AUD/CHF OTC", type:"OTC", cat:"forex"},
+        {id:"CADJPY_OTC", name:"CAD/JPY OTC", type:"OTC", cat:"forex"},
+        {id:"EURJPY_OTC", name:"EUR/JPY OTC", type:"OTC", cat:"forex"},
+        {id:"GBPJPY_OTC", name:"GBP/JPY OTC", type:"OTC", cat:"forex"},
+        {id:"NZDJPY_OTC", name:"NZD/JPY OTC", type:"OTC", cat:"forex"},
+        {id:"EURCHF_OTC", name:"EUR/CHF OTC", type:"OTC", cat:"forex"},
+        {id:"EURNZD_OTC", name:"EUR/NZD OTC", type:"OTC", cat:"forex"},
+        {id:"GBPAUD_OTC", name:"GBP/AUD OTC", type:"OTC", cat:"forex"},
+        {id:"EURAUD_OTC", name:"EUR/AUD OTC", type:"OTC", cat:"forex"},
+        {id:"EURCAD_OTC", name:"EUR/CAD OTC", type:"OTC", cat:"forex"},
+        {id:"AUDJPY_OTC", name:"AUD/JPY OTC", type:"OTC", cat:"forex"},
+        {id:"GBPCAD_OTC", name:"GBP/CAD OTC", type:"OTC", cat:"forex"},
+        {id:"GBPCHF_OTC", name:"GBP/CHF OTC", type:"OTC", cat:"forex"},
+        {id:"CADCHF_OTC", name:"CAD/CHF OTC", type:"OTC", cat:"forex"},
+        {id:"CHFJPY_OTC", name:"CHF/JPY OTC", type:"OTC", cat:"forex"},
+        {id:"AUDNZD_OTC", name:"AUD/NZD OTC", type:"OTC", cat:"forex"},
+        {id:"GBPNZD_OTC", name:"GBP/NZD OTC", type:"OTC", cat:"forex"},
+        {id:"NZDCAD_OTC", name:"NZD/CAD OTC", type:"OTC", cat:"forex"},
+        {id:"NZDCHF_OTC", name:"NZD/CHF OTC", type:"OTC", cat:"forex"},
+        {id:"EURNOK_OTC", name:"EUR/NOK OTC", type:"OTC", cat:"forex"},
+        {id:"USDNOK_OTC", name:"USD/NOK OTC", type:"OTC", cat:"forex"},
+        {id:"USDSEK_OTC", name:"USD/SEK OTC", type:"OTC", cat:"forex"},
+        {id:"GBPNOK_OTC", name:"GBP/NOK OTC", type:"OTC", cat:"forex"},
+        {id:"CHFNOK_OTC", name:"CHF/NOK OTC", type:"OTC", cat:"forex"},
+        {id:"UAHUSD_OTC", name:"UAH/USD OTC", type:"OTC", cat:"forex"},
+        // ===== FOREX REAL =====
+        {id:"AUDUSD_REAL", name:"AUD/USD", type:"REAL", cat:"forex"},
+        {id:"EURUSD_REAL", name:"EUR/USD", type:"REAL", cat:"forex"},
+        {id:"GBPUSD_REAL", name:"GBP/USD", type:"REAL", cat:"forex"},
+        {id:"USDJPY_REAL", name:"USD/JPY", type:"REAL", cat:"forex"},
+        {id:"USDCAD_REAL", name:"USD/CAD", type:"REAL", cat:"forex"},
+        {id:"EURGBP_REAL", name:"EUR/GBP", type:"REAL", cat:"forex"},
+        {id:"EURJPY_REAL", name:"EUR/JPY", type:"REAL", cat:"forex"},
+        {id:"EURAUD_REAL", name:"EUR/AUD", type:"REAL", cat:"forex"},
+        {id:"EURCAD_REAL", name:"EUR/CAD", type:"REAL", cat:"forex"},
+        {id:"GBPJPY_REAL", name:"GBP/JPY", type:"REAL", cat:"forex"},
+        {id:"GBPCAD_REAL", name:"GBP/CAD", type:"REAL", cat:"forex"},
+        {id:"AUDJPY_REAL", name:"AUD/JPY", type:"REAL", cat:"forex"},
+        {id:"AUDCHF_REAL", name:"AUD/CHF", type:"REAL", cat:"forex"},
+        {id:"AUDCAD_REAL", name:"AUD/CAD", type:"REAL", cat:"forex"},
+        {id:"CADJPY_REAL", name:"CAD/JPY", type:"REAL", cat:"forex"},
+        {id:"CADCHF_REAL", name:"CAD/CHF", type:"REAL", cat:"forex"},
+        {id:"CHFJPY_REAL", name:"CHF/JPY", type:"REAL", cat:"forex"},
+        {id:"EURCHF_REAL", name:"EUR/CHF", type:"REAL", cat:"forex"},
+        {id:"GBPAUD_REAL", name:"GBP/AUD", type:"REAL", cat:"forex"},
+        // ===== CRYPTO =====
+        {id:"BTCUSD_OTC", name:"BTC/USD OTC", type:"OTC", cat:"crypto"},
+        {id:"ETHUSD_OTC", name:"ETH/USD OTC", type:"OTC", cat:"crypto"},
+        {id:"SOLUSD_OTC", name:"SOL/USD OTC", type:"OTC", cat:"crypto"},
+        {id:"BNBUSD_OTC", name:"BNB/USD OTC", type:"OTC", cat:"crypto"},
+        // ===== INDEX =====
+        {id:"INDEX250_OTC", name:"INDEX 250", type:"OTC", cat:"index"},
+        {id:"ASIA200_OTC", name:"ASIA 200", type:"OTC", cat:"index"}
+    ];
+
+    const TABS = [
+        { id: "all",    titleKey: "cp_tab_all" },
+        { id: "forex",  titleKey: "cp_tab_forex" },
+        { id: "crypto", titleKey: "cp_tab_crypto" },
+        { id: "otc",    titleKey: "cp_tab_otc" }
+    ];
 
     const favKey = "pair_favorites_v1";
     const favSet = new Set(JSON.parse(localStorage.getItem(favKey) || "[]"));
-    let currentTab = "fiat";
+    let currentTab = "all";
     let favOnly = false;
     let query = "";
 
@@ -1030,37 +909,52 @@ ensureDefaultModel();
     const leftTitle   = document.getElementById("cpLeftTitle");
     const searchInput = document.getElementById("cpSearch");
     const favOnlyBtn  = document.getElementById("cpFavOnly");
+    const tabsHost    = document.getElementById("cpTabs");
 
     function open(){ overlay.setAttribute("aria-hidden","false"); document.body.style.overflow="hidden"; render(); }
     function close(){ overlay.setAttribute("aria-hidden","true"); document.body.style.overflow=""; }
-    function poolAll(){ return [].concat(DATA.fiat||[], DATA.crypto||[], DATA.commod||[], DATA.stocks||[], DATA.docs||[]); }
+
+    function renderTabs() {
+        if (!tabsHost) return;
+        tabsHost.innerHTML = TABS.map(tab => {
+            const selected = tab.id === currentTab;
+            return `<button class="cp-tab" data-tab="${tab.id}" aria-selected="${selected}" title="${t(tab.titleKey)}">${t(tab.titleKey)}</button>`;
+        }).join("");
+    }
+
+    function getPoolByTab() {
+        if (currentTab === "all")    return ASSETS.slice();
+        if (currentTab === "forex")  return ASSETS.filter(a => a.cat === "forex");
+        if (currentTab === "crypto") return ASSETS.filter(a => a.cat === "crypto");
+        if (currentTab === "otc")    return ASSETS.filter(a => a.type === "OTC");
+        return ASSETS.slice();
+    }
 
     function render(){
         const q = query.trim().toLowerCase();
-        let raw;
+        let raw, titleText;
+
         if (q) {
-            leftTitle.textContent = t("cp_title_search");
-            favOnlyBtn.style.display = "none";
-            raw = poolAll().filter(x => x.name.toLowerCase().includes(q));
-        } else if (currentTab === "fav") {
-            leftTitle.textContent = t("cp_title_fav");
-            favOnlyBtn.style.display = "none";
-            raw = poolAll().filter(x => favSet.has(x.id));
+            titleText = t("cp_title_search");
+            raw = ASSETS.filter(a => a.name.toLowerCase().includes(q));
+            if (favOnlyBtn) favOnlyBtn.style.display = "none";
         } else {
-            leftTitle.textContent = t("cp_title_" + currentTab);
-            favOnlyBtn.style.display = "";
-            raw = DATA[currentTab] || [];
+            titleText = t("cp_tab_" + currentTab);
+            raw = getPoolByTab();
+            if (favOnlyBtn) favOnlyBtn.style.display = "";
         }
 
-        const filtered = raw.filter(item => (currentTab === "fav" || q) ? true : (favOnly ? favSet.has(item.id) : true));
+        if (favOnly) raw = raw.filter(a => favSet.has(a.id));
 
-        list.innerHTML = filtered.map(it => `
+        if (leftTitle) leftTitle.textContent = titleText;
+
+        list.innerHTML = raw.map(it => `
       <div class="cp-item" data-id="${it.id}">
         <div class="cp-title">
           <img class="cp-star" data-star data-id="${it.id}" src="images/icons/StarFilled.svg" alt="★" style="opacity:${favSet.has(it.id)?1:.25}" />
           <div class="cp-name">${it.name}</div>
         </div>
-        <div class="cp-market">${it.market||""}</div>
+        <div class="cp-market">${it.type || ""}</div>
       </div>
     `).join("") || `<div style="padding:24px;color:var(--cp-muted);">${t("cp_empty")}</div>`;
 
@@ -1077,7 +971,7 @@ ensureDefaultModel();
         list.querySelectorAll(".cp-item").forEach(row=>{
             row.addEventListener("click", ()=>{
                 const id = row.dataset.id;
-                const item = poolAll().find(x=>x.id===id);
+                const item = ASSETS.find(x=>x.id===id);
                 if (!item) return;
                 state.pair = item.name;
                 const field = document.getElementById("pairField");
@@ -1089,25 +983,28 @@ ensureDefaultModel();
         });
     }
 
-    document.getElementById("cpTabs").addEventListener("click", (e)=>{
+    renderTabs();
+
+    tabsHost?.addEventListener("click", (e)=>{
         const tab = e.target.closest(".cp-tab");
         if (!tab) return;
-        document.querySelectorAll(".cp-tab").forEach(t=>t.setAttribute("aria-selected","false"));
-        tab.setAttribute("aria-selected","true");
         currentTab = tab.dataset.tab;
+        query = "";
+        if (searchInput) searchInput.value = "";
+        renderTabs();
         render();
     });
 
     let _st = 0;
-    searchInput.addEventListener("input", ()=>{
+    searchInput?.addEventListener("input", ()=>{
         clearTimeout(_st);
         _st = setTimeout(()=>{ query = searchInput.value; render(); }, 100);
     });
-    favOnlyBtn.addEventListener("click", ()=>{ favOnly = !favOnly; favOnlyBtn.setAttribute("aria-pressed", String(favOnly)); render(); });
-    overlay.addEventListener("click", (e)=>{ if (e.target === overlay) close(); });
-    document.addEventListener("keydown", (e)=>{ if (e.key==="Escape" && overlay.getAttribute("aria-hidden")==="false") close(); });
+    favOnlyBtn?.addEventListener("click", ()=>{ favOnly = !favOnly; favOnlyBtn.setAttribute("aria-pressed", String(favOnly)); render(); });
+    overlay?.addEventListener("click", (e)=>{ if (e.target === overlay) close(); });
+    document.addEventListener("keydown", (e)=>{ if (e.key==="Escape" && overlay && overlay.getAttribute("aria-hidden")==="false") close(); });
 
-    window.CurrencyPairPopup = { open, close, render };
+    window.CurrencyPairPopup = { open, close, render, renderTabs };
 })();
 
 // =========================
