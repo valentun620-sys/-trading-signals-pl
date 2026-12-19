@@ -739,3 +739,195 @@ body.analysis-open .wave-loader{opacity:0;transform:scale(.96)}
 .faq-list .faq-item:nth-child(2) {
     display: none !important;
 }
+/* =============================
+   ComfortTrade-style pair popup
+   ============================= */
+.cp-overlay {
+    background: rgba(5, 10, 25, 0.72) !important;
+    backdrop-filter: blur(6px);
+}
+
+.cp {
+    background: #0b1628 !important;
+    border: 1px solid rgba(80, 160, 255, 0.15) !important;
+    border-radius: 18px !important;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6) !important;
+    overflow: hidden !important;
+}
+
+.cp-header {
+    background: #0e1b30 !important;
+    padding: 14px 14px 10px 14px !important;
+    border-bottom: 1px solid rgba(80, 160, 255, 0.08) !important;
+}
+
+.cp-tabs {
+    display: flex !important;
+    gap: 8px !important;
+    padding: 0 !important;
+    margin: 0 0 10px 0 !important;
+    background: transparent !important;
+}
+
+.cp-tab {
+    flex: 1 !important;
+    padding: 10px 12px !important;
+    border-radius: 12px !important;
+    background: #13233d !important;
+    color: #8fa9c9 !important;
+    font-weight: 600 !important;
+    font-size: 13px !important;
+    border: 1px solid transparent !important;
+    transition: all .15s ease !important;
+    text-transform: none !important;
+    letter-spacing: 0 !important;
+}
+
+.cp-tab:hover {
+    background: #172b4a !important;
+    color: #cfe0f5 !important;
+}
+
+.cp-tab[aria-selected="true"] {
+    background: #1e3a63 !important;
+    color: #ffffff !important;
+    border-color: #3b82f6 !important;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.25) !important;
+}
+
+.cp-search-row {
+    display: flex !important;
+    gap: 8px !important;
+    align-items: center !important;
+}
+
+.cp-search {
+    flex: 1 !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    background: #12203a !important;
+    border: 1px solid rgba(80, 160, 255, 0.12) !important;
+    border-radius: 12px !important;
+    padding: 0 12px !important;
+    height: 42px !important;
+}
+
+.cp-search input {
+    flex: 1 !important;
+    background: transparent !important;
+    border: none !important;
+    outline: none !important;
+    color: #e6f0ff !important;
+    font-size: 14px !important;
+    height: 100% !important;
+}
+
+.cp-search input::placeholder {
+    color: #5a7396 !important;
+}
+
+.cp-fav {
+    width: 42px !important;
+    height: 42px !important;
+    border-radius: 12px !important;
+    background: #12203a !important;
+    border: 1px solid rgba(80, 160, 255, 0.12) !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    cursor: pointer !important;
+    transition: all .15s ease !important;
+}
+
+.cp-fav:hover {
+    background: #172b4a !important;
+}
+
+.cp-fav[aria-pressed="true"] {
+    background: #1e3a63 !important;
+    border-color: #3b82f6 !important;
+}
+
+.cp-headrow {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    padding: 12px 16px 8px 16px !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.08em !important;
+    text-transform: uppercase !important;
+    color: #5a7396 !important;
+    background: #0e1b30 !important;
+}
+
+.cp-list {
+    max-height: 55vh !important;
+    overflow-y: auto !important;
+    padding: 4px 8px 8px 8px !important;
+    scrollbar-width: thin !important;
+    scrollbar-color: #2b476f #0b1628 !important;
+}
+
+.cp-list::-webkit-scrollbar {
+    width: 8px !important;
+}
+
+.cp-list::-webkit-scrollbar-track {
+    background: #0b1628 !important;
+    border-radius: 8px !important;
+}
+
+.cp-list::-webkit-scrollbar-thumb {
+    background: #2b476f !important;
+    border-radius: 8px !important;
+    border: 2px solid #0b1628 !important;
+}
+
+.cp-list::-webkit-scrollbar-thumb:hover {
+    background: #3b82f6 !important;
+}
+
+.cp-item {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    padding: 12px 10px !important;
+    border-radius: 12px !important;
+    cursor: pointer !important;
+    transition: background .12s ease !important;
+}
+
+.cp-item:hover {
+    background: #13233d !important;
+}
+
+.cp-title {
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+}
+
+.cp-star {
+    width: 18px !important;
+    height: 18px !important;
+    cursor: pointer !important;
+    filter: drop-shadow(0 0 2px rgba(255, 200, 0, 0.3)) !important;
+}
+
+.cp-name {
+    color: #e6f0ff !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+}
+
+.cp-market {
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    color: #4ade80 !important; /* зелений, як payout на ComfortTrade */
+    background: rgba(74, 222, 128, 0.1) !important;
+    padding: 3px 8px !important;
+    border-radius: 6px !important;
+    letter-spacing: 0.04em !important;
+}
