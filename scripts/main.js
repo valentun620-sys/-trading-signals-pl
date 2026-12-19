@@ -19,9 +19,6 @@ document.addEventListener("DOMContentLoaded", () => {
         document.body.style.overflow = "";
     }
 
-
-
-    // close handlers
     sheet?.addEventListener("click", (e) => {
         const t = e.target;
         if (t.matches("[data-close]") || t.closest("#vipClose")) closeVip();
@@ -29,10 +26,8 @@ document.addEventListener("DOMContentLoaded", () => {
     document.getElementById("vipClose")?.addEventListener("click", closeVip);
     document.getElementById("vipLater")?.addEventListener("click", closeVip);
 
-    // ESC
     document.addEventListener("keydown", (e)=>{ if (e.key === "Escape" && sheet && sheet.getAttribute("aria-hidden")==="false") closeVip(); });
 
-    // Basic swipe-down
     let startY = null;
     sheet?.addEventListener("touchstart", (e)=>{ startY = e.touches[0].clientY; }, {passive:true});
     sheet?.addEventListener("touchmove",  ()=>{}, {passive:true});
@@ -43,7 +38,6 @@ document.addEventListener("DOMContentLoaded", () => {
         startY = null;
     });
 
-    // CTA
     document.getElementById("vipGet")?.addEventListener("click", ()=>{
         localStorage.setItem("vipIntent","1");
         closeVip();
@@ -55,13 +49,12 @@ document.addEventListener("DOMContentLoaded", () => {
 // =============================
 let state = {
     pair: null,
-    time: null,            // "S5/M1/..."
-    expiry: null,          // duplicate tag
-    expirySeconds: null,   // seconds number
+    time: null,
+    expiry: null,
+    expirySeconds: null,
     model: null
 };
 
-// Модель по умолчанию (фиксированная)
 const DEFAULT_MODEL = "NeuralEdge v2.0";
 
 function ensureDefaultModel(force = false) {
@@ -73,12 +66,6 @@ function ensureDefaultModel(force = false) {
     }
     checkReady();
 }
-
-// порядок вызовов рядом с restoreState():
-restoreState();
-ensureDefaultModel(true);   // жёстко перезапишет сохранённое старое имя
-
-
 
 // =============================
 // Persistence
@@ -125,7 +112,6 @@ function restoreResult() {
         if (!raw) return;
         const r = JSON.parse(raw);
 
-        // 1) Direction + icon
         const dirEl = document.getElementById("sigDirection");
         if (dirEl) {
             dirEl.textContent = i18nFormatDirection(!!r.isBuy);
@@ -135,7 +121,6 @@ function restoreResult() {
         const iconBox = document.getElementById("sigDirIcon");
         if (iconBox) iconBox.innerHTML = r.isBuy ? BUY_SVG : SELL_SVG;
 
-        // 2) Fields (localized)
         const setText = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v ?? t("v_dash"); };
         setText("sigPair",     r.pair);
         setText("sigConf",     r.conf);
@@ -146,7 +131,6 @@ function restoreResult() {
         setText("sigTime",     r.time);
         setText("sigValid",    r.valid);
 
-        // 3) Show result and raise card
         const viewA = document.getElementById("sigAnalysis");
         const viewR = document.getElementById("sigResult");
         if (viewA && viewR) {
@@ -169,7 +153,7 @@ function restoreResult() {
 function selectField(field) {
     if (field === "pair")   { CurrencyPairPopup.open();   return; }
     if (field === "expiry") { CurrencyExpiryPopup.open(); return; }
-    if (field === "model")  { /* модель фиксирована, поп-ап не нужен */ return; }
+    if (field === "model")  { return; }
 
     const value = prompt(`Choose value for: ${field}`);
     if (!value) return;
@@ -179,7 +163,6 @@ function selectField(field) {
     checkReady();
     saveState();
 }
-
 
 function checkReady() {
     const btn = document.getElementById("getSignalBtn");
@@ -194,7 +177,6 @@ function checkReady() {
     }
 }
 
-// Show selected model on first render
 document.addEventListener("DOMContentLoaded", () => {
     const model = state.model || document.getElementById("modelField")?.value || "NeuralEdge v2.0";
     const span = document.getElementById("selectedModel");
@@ -215,6 +197,8 @@ function toggleFAQ(button) {
 const SUP_LANGS = [
     { code: "pl", label: "Polski", short: "PL", dir: "ltr" },
     { code: "en", label: "English", short: "EN", dir: "ltr" },
+    { code: "uk", label: "Українська", short: "UK", dir: "ltr" },
+    { code: "ru", label: "Русский", short: "RU", dir: "ltr" },
 ];
 
 const langWrap = document.getElementById("langDropdown");
@@ -224,9 +208,9 @@ const langFlag = document.getElementById("langFlag");
 const langCode = document.getElementById("langCode");
 
 const I18N = {
-    // ===== PL (DOMYŚLNY) =====
+    // ===== PL =====
     pl: {
-        app_title: "Pocket Signals",
+        app_title: "Fast_Trade AI",
         lang_select_aria: "Wybierz język",
         hero_title: "Handluj z AI",
         hero_sub: "Inteligentne sygnały dla zyskownego handlu",
@@ -320,12 +304,12 @@ const I18N = {
         vip_feat_4_t: "Rozszerzone rynki",
         vip_feat_4_s: "pakiety akcji, indeksów i krypto.",
         vip_how_h4: "Jak uzyskać VIP",
-        vip_how_p: "Handluj na PocketOption. VIP przyznawany jest automatycznie za obrót.",
+        vip_how_p: "Handluj na ComfortTrade. VIP przyznawany jest automatycznie za obrót.",
     },
 
     // ===== EN =====
     en: {
-        app_title: "Pocket Signals",
+        app_title: "Fast_Trade AI",
         lang_select_aria: "Select language",
         hero_title: "Trade with AI",
         hero_sub: "Smart signals for profitable trading",
@@ -419,7 +403,205 @@ const I18N = {
         vip_feat_4_t: "Extended markets",
         vip_feat_4_s: "packages for stocks, indices, crypto.",
         vip_how_h4: "How to get VIP",
-        vip_how_p: "Keep trading on PocketOption. VIP is granted automatically based on your turnover.",
+        vip_how_p: "Keep trading on ComfortTrade. VIP is granted automatically based on your turnover.",
+    },
+
+    // ===== UK =====
+    uk: {
+        app_title: "Fast_Trade AI",
+        lang_select_aria: "Виберіть мову",
+        hero_title: "Торгуй з AI",
+        hero_sub: "Розумні сигнали для прибуткової торгівлі",
+        header_become_vip: "",
+        field_pair_label: "Валютна пара",
+        field_pair_ph: "Виберіть пару",
+        field_expiry_label: "Час експірації",
+        field_expiry_ph: "Виберіть час",
+        field_model_label: "Модель AI",
+        field_model_ph: "Виберіть модель",
+        btn_get_signal: "Отримати сигнал",
+
+        signal_title: "Сигнал",
+        signal_model_prefix: "Модель:",
+        steps_1_t: "Технічний скринінг",
+        steps_1_s: "Індикатори, рівні, волатильність",
+        steps_2_t: "Розпізнавання патернів",
+        steps_2_s: "Тренди, фігури, свічки",
+        steps_3_t: "Математичне моделювання",
+        steps_3_s: "Ймовірність та ризик",
+        steps_4_t: "Генерація сигналу",
+        steps_4_s: "Агрегація та нормалізація",
+        steps_5_t: "Крос-валідація",
+        steps_5_s: "Узгодженість та контроль помилок",
+
+        dir_buy: "КУПІВЛЯ",
+        dir_sell: "ПРОДАЖ",
+        k_conf: "ВПЕВНЕНІСТЬ",
+        k_acc: "ТОЧНІСТЬ",
+        k_market: "РИНОК",
+        k_strength: "СИЛА",
+        k_volume: "ОБСЯГ",
+        k_time: "ЧАС",
+        k_valid: "ДІЙСНО ДО",
+        v_strength_high: "Сильна",
+        v_strength_medium: "Середня",
+        v_vol_low: "Низький",
+        v_vol_medium: "Середній",
+        v_vol_high: "Високий",
+        v_market_otc: "OTC",
+        v_dash: "—",
+        btn_repeat: "Повторити",
+        btn_reset: "Скинути",
+
+        faq_title: "FAQ",
+        faq_q1: "Що таке AI сигнал?",
+        faq_a1: "Сигнал генерується штучним інтелектом на основі аналізу ринку.",
+        faq_q2: "",
+        faq_a2: "",
+        faq_q3: "Що таке час експірації?",
+        faq_a3: "Момент, коли угода автоматично закривається. Виберіть те, що підходить вашій стратегії.",
+        faq_q4: "Чим відрізняються моделі?",
+        faq_a4: "Моделі відрізняються продуктивністю та обчислювальною потужністю — очікуйте різні сигнали.",
+        faq_q5: "Чи точні сигнали?",
+        faq_a5: "Сигнали агрегуються з багатьох ринків для підвищення стабільності.",
+
+        cp_title_fiat: "Валюти",
+        cp_title_crypto: "Крипто",
+        cp_title_commod: "Товари",
+        cp_title_stocks: "Акції",
+        cp_title_docs: "Індекси",
+        cp_title_fav: "Улюблені",
+        cp_title_search: "Пошук",
+        cp_search_ph: "Пошук",
+        cp_fav_only_title: "Тільки улюблені",
+        cp_head_market: "Ринок",
+        cp_empty: "Нічого не знайдено",
+
+        ex_title: "Час експірації",
+        md_title: "Модель AI",
+        md_v1: "NeuralEdge v2.0",
+        md_v2: "NeuralEdge v2.0",
+        md_vip_note: "",
+
+        vip_sheet_title: "Отримати VIP доступ",
+        vip_close_aria: "Закрити",
+        vip_hero_badge: "Ексклюзивний доступ",
+        vip_hero_h4: "Більше точності. Більше ринків. Менше ризику.",
+        vip_hero_sub: "VIP відкриває розширену модель, пріоритетні сигнали та інструменти ризику.",
+        vip_compare_free: "Базовий",
+        vip_compare_vip: "VIP",
+        vip_free_list: [],
+        vip_paid_list: [],
+        vip_h3: "Що дає VIP",
+        vip_feat_1_t: "+ до 12% ↑ точності",
+        vip_feat_1_s: "завдяки ансамблям та калібруванню ймовірностей.",
+        vip_feat_2_t: "Пріоритетна доставка",
+        vip_feat_2_s: "VIP отримує сигнал першим.",
+        vip_feat_3_t: "Посібники з ризику",
+        vip_feat_3_s: "адаптивний лот/експірація під волатильність.",
+        vip_feat_4_t: "Розширені ринки",
+        vip_feat_4_s: "пакети для акцій, індексів, крипто.",
+        vip_how_h4: "Як отримати VIP",
+        vip_how_p: "Торгуйте на ComfortTrade. VIP надається автоматично за обіг.",
+    },
+
+    // ===== RU =====
+    ru: {
+        app_title: "Fast_Trade AI",
+        lang_select_aria: "Выберите язык",
+        hero_title: "Торгуй с AI",
+        hero_sub: "Умные сигналы для прибыльной торговли",
+        header_become_vip: "",
+        field_pair_label: "Валютная пара",
+        field_pair_ph: "Выберите пару",
+        field_expiry_label: "Время экспирации",
+        field_expiry_ph: "Выберите время",
+        field_model_label: "Модель AI",
+        field_model_ph: "Выберите модель",
+        btn_get_signal: "Получить сигнал",
+
+        signal_title: "Сигнал",
+        signal_model_prefix: "Модель:",
+        steps_1_t: "Технический скрининг",
+        steps_1_s: "Индикаторы, уровни, волатильность",
+        steps_2_t: "Распознавание паттернов",
+        steps_2_s: "Тренды, фигуры, свечи",
+        steps_3_t: "Математическое моделирование",
+        steps_3_s: "Вероятность и риск",
+        steps_4_t: "Генерация сигнала",
+        steps_4_s: "Агрегация и нормализация",
+        steps_5_t: "Кросс-валидация",
+        steps_5_s: "Согласованность и контроль ошибок",
+
+        dir_buy: "ПОКУПКА",
+        dir_sell: "ПРОДАЖА",
+        k_conf: "УВЕРЕННОСТЬ",
+        k_acc: "ТОЧНОСТЬ",
+        k_market: "РЫНОК",
+        k_strength: "СИЛА",
+        k_volume: "ОБЪЁМ",
+        k_time: "ВРЕМЯ",
+        k_valid: "ДЕЙСТВИТЕЛЬНО ДО",
+        v_strength_high: "Сильная",
+        v_strength_medium: "Средняя",
+        v_vol_low: "Низкий",
+        v_vol_medium: "Средний",
+        v_vol_high: "Высокий",
+        v_market_otc: "OTC",
+        v_dash: "—",
+        btn_repeat: "Повторить",
+        btn_reset: "Сбросить",
+
+        faq_title: "FAQ",
+        faq_q1: "Что такое AI сигнал?",
+        faq_a1: "Сигнал генерируется искусственным интеллектом на основе анализа рынка.",
+        faq_q2: "",
+        faq_a2: "",
+        faq_q3: "Что такое время экспирации?",
+        faq_a3: "Момент, когда сделка автоматически закрывается. Выберите то, что подходит вашей стратегии.",
+        faq_q4: "Чем отличаются модели?",
+        faq_a4: "Модели отличаются производительностью и вычислительной мощностью — ожидайте разные сигналы.",
+        faq_q5: "Точны ли сигналы?",
+        faq_a5: "Сигналы агрегируются с многих рынков для повышения стабильности.",
+
+        cp_title_fiat: "Валюты",
+        cp_title_crypto: "Крипто",
+        cp_title_commod: "Товары",
+        cp_title_stocks: "Акции",
+        cp_title_docs: "Индексы",
+        cp_title_fav: "Избранные",
+        cp_title_search: "Поиск",
+        cp_search_ph: "Поиск",
+        cp_fav_only_title: "Только избранные",
+        cp_head_market: "Рынок",
+        cp_empty: "Ничего не найдено",
+
+        ex_title: "Время экспирации",
+        md_title: "Модель AI",
+        md_v1: "NeuralEdge v2.0",
+        md_v2: "NeuralEdge v2.0",
+        md_vip_note: "",
+
+        vip_sheet_title: "Получить VIP доступ",
+        vip_close_aria: "Закрыть",
+        vip_hero_badge: "Эксклюзивный доступ",
+        vip_hero_h4: "Больше точности. Больше рынков. Меньше риска.",
+        vip_hero_sub: "VIP открывает расширенную модель, приоритетные сигналы и инструменты риска.",
+        vip_compare_free: "Базовый",
+        vip_compare_vip: "VIP",
+        vip_free_list: [],
+        vip_paid_list: [],
+        vip_h3: "Что даёт VIP",
+        vip_feat_1_t: "+ до 12% ↑ точности",
+        vip_feat_1_s: "за счёт ансамблей и калибровки вероятностей.",
+        vip_feat_2_t: "Приоритетная доставка",
+        vip_feat_2_s: "VIP получает сигнал первым.",
+        vip_feat_3_t: "Руководства по риску",
+        vip_feat_3_s: "адаптивный лот/экспирация под волатильность.",
+        vip_feat_4_t: "Расширенные рынки",
+        vip_feat_4_s: "пакеты для акций, индексов, крипто.",
+        vip_how_h4: "Как получить VIP",
+        vip_how_p: "Торгуйте на ComfortTrade. VIP предоставляется автоматически за оборот.",
     },
 };
 
@@ -438,17 +620,14 @@ function applyI18nToDOM() {
 
     try { document.title = t("app_title") || document.title; } catch(_){}
 
-    // Header
     const vipText = document.getElementById("vipText");
     if (vipText) vipText.textContent = t("header_become_vip");
 
     document.querySelector("#langMenu")?.setAttribute("aria-label", t("lang_select_aria"));
 
-    // Hero
     document.querySelector(".main-heading h1")?.replaceChildren(t("hero_title"));
     document.querySelector(".main-heading p")?.replaceChildren(t("hero_sub"));
 
-    // Form labels & placeholders
     const pairLabel = document.querySelector('.glass-card .field-block:nth-of-type(1) label');
     const expLabel  = document.querySelector('.glass-card .field-block:nth-of-type(2) label');
     const modelLabel= document.querySelector('.glass-card .field-block:nth-of-type(3) label');
@@ -466,7 +645,6 @@ function applyI18nToDOM() {
     const getBtn = document.getElementById("getSignalBtn");
     if (getBtn) getBtn.textContent = t("btn_get_signal");
 
-    // Signal card
     document.querySelector(".signal-title span")?.replaceChildren(t("signal_title"));
     const modelPrefix = document.querySelector(".signal-model");
     if (modelPrefix) {
@@ -474,12 +652,10 @@ function applyI18nToDOM() {
         modelPrefix.replaceChildren(`${t("signal_model_prefix")} `, (()=>{ const s=document.createElement("span"); s.id="selectedModel"; s.textContent=curModel; return s; })());
     }
 
-    // ТЕ ПАРЫ КОТОРЫЕ БЫЛИ НА АНГЛИЙСКОМ (CONFIDENCE / ACCURACY)
     const counterLabels = document.querySelectorAll(".rg2-counter .k");
     if (counterLabels[0]) counterLabels[0].textContent = t("k_conf");
     if (counterLabels[1]) counterLabels[1].textContent = t("k_acc");
 
-    // Steps
     const steps = Array.from(document.querySelectorAll("#sigSteps .sig-step"));
     const stepKeys = [
         ["steps_1_t","steps_1_s"],
@@ -494,7 +670,6 @@ function applyI18nToDOM() {
         if (sub) sub.textContent = t(stepKeys[i][1]);
     });
 
-    // Result keys (left column)
     const rows = Array.from(document.querySelectorAll(".rg2-list .row"));
     const kOrder = ["k_market","k_strength","k_volume","k_time","k_valid"];
     rows.forEach((row, idx)=>{
@@ -502,13 +677,11 @@ function applyI18nToDOM() {
         if (!k) return;
         k.textContent = t(kOrder[idx]);
     });
-    // buttons
     const rep = document.getElementById("sigRepeat");
     const rst = document.getElementById("sigReset");
     if (rep) rep.textContent = t("btn_repeat");
     if (rst) rst.textContent = t("btn_reset");
 
-    // FAQ
     const faqTitle = document.querySelector(".faq-title");
     if (faqTitle) faqTitle.textContent = t("faq_title");
     const faqItems = Array.from(document.querySelectorAll(".faq-item"));
@@ -523,7 +696,6 @@ function applyI18nToDOM() {
         }
     });
 
-    // Pair popup
     const cpTabs = document.querySelectorAll("#cpTabs .cp-tab");
     const tabMap = ["cp_title_fiat","cp_title_crypto","cp_title_commod","cp_title_stocks","cp_title_docs"];
     cpTabs.forEach((btn, i)=>{ btn.title = t(tabMap[i]); });
@@ -531,13 +703,10 @@ function applyI18nToDOM() {
     document.getElementById("cpFavOnly")?.setAttribute("title", t("cp_fav_only_title"));
     document.getElementById("cpLeftTitle")?.replaceChildren(t("cp_title_fiat"));
 
-    // Expiry
     document.querySelector("#exPopup .ex-title")?.replaceChildren(t("ex_title"));
 
-    // Model
     document.querySelector("#mdPopup .md-title")?.replaceChildren(t("md_title"));
 
-    // VIP
     document.getElementById("vipTitle")?.replaceChildren(t("vip_sheet_title"));
     document.querySelector('.vip-close')?.setAttribute("aria-label", t("vip_close_aria"));
     document.querySelector(".vip-badge")?.replaceChildren(t("vip_hero_badge"));
@@ -610,7 +779,6 @@ document.addEventListener("click", (e) => {
     }
 });
 
-// Init language
 renderLangMenu();
 setCurrentLang(localStorage.getItem(LANG_KEY) || "pl");
 
@@ -649,7 +817,6 @@ const BUY_SVG = `
   </g>
 </svg>`;
 
-// Restore form/result on load
 restoreState();
 restoreResult();
 ensureDefaultModel();
