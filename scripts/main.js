@@ -195,10 +195,10 @@ function toggleFAQ(button) {
 // Languages + I18N
 // =============================
 const SUP_LANGS = [
-    { code: "pl", label: "Polski", short: "PL", dir: "ltr" },
-    { code: "en", label: "English", short: "EN", dir: "ltr" },
     { code: "uk", label: "Українська", short: "UK", dir: "ltr" },
     { code: "ru", label: "Русский", short: "RU", dir: "ltr" },
+    { code: "pl", label: "Polski", short: "PL", dir: "ltr" },
+    { code: "en", label: "English", short: "EN", dir: "ltr" },
 ];
 
 const langWrap = document.getElementById("langDropdown");
@@ -208,204 +208,6 @@ const langFlag = document.getElementById("langFlag");
 const langCode = document.getElementById("langCode");
 
 const I18N = {
-    // ===== PL =====
-    pl: {
-        app_title: "Fast_Trade AI",
-        lang_select_aria: "Wybierz język",
-        hero_title: "Handluj z AI",
-        hero_sub: "Inteligentne sygnały dla zyskownego handlu",
-        header_become_vip: "",
-        field_pair_label: "Para walutowa",
-        field_pair_ph: "Wybierz parę",
-        field_expiry_label: "Czas wygaśnięcia",
-        field_expiry_ph: "Wybierz czas",
-        field_model_label: "Model AI",
-        field_model_ph: "Wybierz model",
-        btn_get_signal: "Pobierz sygnał",
-
-        signal_title: "Sygnał",
-        signal_model_prefix: "Model:",
-        steps_1_t: "Screening techniczny",
-        steps_1_s: "Wskaźniki, poziomy, zmienność",
-        steps_2_t: "Rozpoznawanie wzorców",
-        steps_2_s: "Trendy, figury, świece",
-        steps_3_t: "Modelowanie matematyczne",
-        steps_3_s: "Prawdopodobieństwo i ryzyko",
-        steps_4_t: "Generowanie sygnału",
-        steps_4_s: "Agregacja i normalizacja",
-        steps_5_t: "Walidacja krzyżowa",
-        steps_5_s: "Spójność i kontrola błędów",
-
-        dir_buy: "KUPNO",
-        dir_sell: "SPRZEDAŻ",
-        k_conf: "PEWNOŚĆ",
-        k_acc: "DOKŁADNOŚĆ",
-        k_market: "RYNEK",
-        k_strength: "SIŁA",
-        k_volume: "WOLUMEN",
-        k_time: "CZAS",
-        k_valid: "WAŻNE DO",
-        v_strength_high: "Silna",
-        v_strength_medium: "Średnia",
-        v_vol_low: "Niski",
-        v_vol_medium: "Średni",
-        v_vol_high: "Wysoki",
-        v_market_otc: "OTC",
-        v_dash: "—",
-        btn_repeat: "Powtórz",
-        btn_reset: "Resetuj",
-
-        faq_title: "FAQ",
-        faq_q1: "Co to jest sygnał AI?",
-        faq_a1: "Sygnał generowany przez sztuczną inteligencję na podstawie analizy rynku.",
-        faq_q2: "",
-        faq_a2: "",
-        faq_q3: "Co to jest czas wygaśnięcia?",
-        faq_a3: "Moment, w którym transakcja zostaje automatycznie zamknięta.",
-        faq_q4: "Czym różnią się modele?",
-        faq_a4: "Modele różnią się wydajnością i mocą obliczeniową.",
-        faq_q5: "Czy sygnały są dokładne?",
-        faq_a5: "Sygnały są agregowane z wielu rynków dla większej stabilności.",
-
-        cp_tab_all: "Wszystkie",
-        cp_tab_forex: "Forex",
-        cp_tab_crypto: "Krypto",
-        cp_tab_otc: "OTC",
-        cp_title_all: "Wszystkie",
-        cp_title_fiat: "Forex",
-        cp_title_crypto: "Krypto",
-        cp_title_otc: "OTC",
-        cp_title_fav: "Ulubione",
-        cp_title_search: "Szukaj",
-        cp_search_ph: "Szukaj",
-        cp_fav_only_title: "Tylko ulubione",
-        cp_empty: "Nic nie znaleziono",
-
-        ex_title: "Czas wygaśnięcia",
-        md_title: "Model AI",
-        md_v1: "NeuralEdge v2.0",
-        md_v2: "NeuralEdge v2.0",
-        md_vip_note: "",
-
-        vip_sheet_title: "Uzyskaj dostęp VIP",
-        vip_close_aria: "Zamknij",
-        vip_hero_badge: "Ekskluzywny dostęp",
-        vip_hero_h4: "Większa dokładność. Więcej rynków.",
-        vip_hero_sub: "VIP odblokowuje zaawansowany model i priorytetowe sygnały.",
-        vip_compare_free: "Podstawowy",
-        vip_compare_vip: "VIP",
-        vip_h3: "Co daje VIP",
-        vip_feat_1_t: "+ do 12% ↑ dokładności",
-        vip_feat_1_s: "dzięki ansamblom.",
-        vip_feat_2_t: "Dostawa priorytetowa",
-        vip_feat_2_s: "VIP otrzymuje sygnał jako pierwszy.",
-        vip_feat_3_t: "Przewodniki ryzyka",
-        vip_feat_3_s: "adaptacyjna wielkość pod zmienność.",
-        vip_feat_4_t: "Rozszerzone rynki",
-        vip_feat_4_s: "pakiety akcji, indeksów i krypto.",
-        vip_how_h4: "Jak uzyskać VIP",
-        vip_how_p: "Handluj na ComfortTrade. VIP przyznawany jest automatycznie za obrót.",
-    },
-
-    // ===== EN =====
-    en: {
-        app_title: "Fast_Trade AI",
-        lang_select_aria: "Select language",
-        hero_title: "Trade with AI",
-        hero_sub: "Smart signals for profitable trading",
-        header_become_vip: "",
-        field_pair_label: "Currency pair",
-        field_pair_ph: "Choose pair",
-        field_expiry_label: "Expiry time",
-        field_expiry_ph: "Choose time",
-        field_model_label: "AI model",
-        field_model_ph: "Choose model",
-        btn_get_signal: "Get signal",
-
-        signal_title: "Signal",
-        signal_model_prefix: "Model:",
-        steps_1_t: "Technical screening",
-        steps_1_s: "Indicators, levels, volatility",
-        steps_2_t: "Pattern recognition",
-        steps_2_s: "Trends, figures, candles",
-        steps_3_t: "Mathematical modeling",
-        steps_3_s: "Probabilities & risk management",
-        steps_4_t: "Signal generation",
-        steps_4_s: "Aggregation & normalization",
-        steps_5_t: "Cross-validation",
-        steps_5_s: "Consistency & error control",
-
-        dir_buy: "BUY",
-        dir_sell: "SELL",
-        k_conf: "CONFIDENCE",
-        k_acc: "ACCURACY",
-        k_market: "MARKET",
-        k_strength: "STRENGTH",
-        k_volume: "VOLUME",
-        k_time: "TIME",
-        k_valid: "VALID UNTIL",
-        v_strength_high: "Strong",
-        v_strength_medium: "Medium",
-        v_vol_low: "Low",
-        v_vol_medium: "Medium",
-        v_vol_high: "High",
-        v_market_otc: "OTC",
-        v_dash: "—",
-        btn_repeat: "Repeat",
-        btn_reset: "Reset",
-
-        faq_title: "FAQ",
-        faq_q1: "What is an AI signal?",
-        faq_a1: "An AI signal is generated by artificial intelligence based on market analysis.",
-        faq_q2: "",
-        faq_a2: "",
-        faq_q3: "What is expiry time?",
-        faq_a3: "The moment when a trade closes automatically. Choose what fits your strategy.",
-        faq_q4: "How do models differ?",
-        faq_a4: "Models differ in performance and compute — expect different signals.",
-        faq_q5: "Are signals accurate?",
-        faq_a5: "Signals are aggregated across many markets and venues to increase robustness.",
-
-        cp_tab_all: "All",
-        cp_tab_forex: "Forex",
-        cp_tab_crypto: "Crypto",
-        cp_tab_otc: "OTC",
-        cp_title_all: "All",
-        cp_title_fiat: "Forex",
-        cp_title_crypto: "Crypto",
-        cp_title_otc: "OTC",
-        cp_title_fav: "Favorites",
-        cp_title_search: "Search",
-        cp_search_ph: "Search",
-        cp_fav_only_title: "Favorites only",
-        cp_empty: "Nothing found",
-
-        ex_title: "Expiry time",
-        md_title: "AI model",
-        md_v1: "NeuralEdge v2.0",
-        md_v2: "NeuralEdge v2.0",
-        md_vip_note: "",
-
-        vip_sheet_title: "Get VIP access",
-        vip_close_aria: "Close",
-        vip_hero_badge: "Exclusive access",
-        vip_hero_h4: "More accuracy. More markets. Less risk.",
-        vip_hero_sub: "VIP unlocks advanced model, priority signals and risk tools.",
-        vip_compare_free: "Basic",
-        vip_compare_vip: "VIP",
-        vip_h3: "What VIP gives",
-        vip_feat_1_t: "+ up to 12% ↑ accuracy",
-        vip_feat_1_s: "via ensembles & probability calibration.",
-        vip_feat_2_t: "Priority delivery",
-        vip_feat_2_s: "VIP gets the signal first.",
-        vip_feat_3_t: "Risk guides",
-        vip_feat_3_s: "adaptive lot/expiry vs volatility.",
-        vip_feat_4_t: "Extended markets",
-        vip_feat_4_s: "packages for stocks, indices, crypto.",
-        vip_how_h4: "How to get VIP",
-        vip_how_p: "Keep trading on ComfortTrade. VIP is granted automatically based on your turnover.",
-    },
-
     // ===== UK =====
     uk: {
         app_title: "Fast_Trade AI",
@@ -603,6 +405,204 @@ const I18N = {
         vip_how_h4: "Как получить VIP",
         vip_how_p: "Торгуйте на ComfortTrade. VIP предоставляется автоматически за оборот.",
     },
+
+    // ===== PL =====
+    pl: {
+        app_title: "Fast_Trade AI",
+        lang_select_aria: "Wybierz język",
+        hero_title: "Handluj z AI",
+        hero_sub: "Inteligentne sygnały dla zyskownego handlu",
+        header_become_vip: "",
+        field_pair_label: "Para walutowa",
+        field_pair_ph: "Wybierz parę",
+        field_expiry_label: "Czas wygaśnięcia",
+        field_expiry_ph: "Wybierz czas",
+        field_model_label: "Model AI",
+        field_model_ph: "Wybierz model",
+        btn_get_signal: "Pobierz sygnał",
+
+        signal_title: "Sygnał",
+        signal_model_prefix: "Model:",
+        steps_1_t: "Screening techniczny",
+        steps_1_s: "Wskaźniki, poziomy, zmienność",
+        steps_2_t: "Rozpoznawanie wzorców",
+        steps_2_s: "Trendy, figury, świece",
+        steps_3_t: "Modelowanie matematyczne",
+        steps_3_s: "Prawdopodobieństwo i ryzyko",
+        steps_4_t: "Generowanie sygnału",
+        steps_4_s: "Agregacja i normalizacja",
+        steps_5_t: "Walidacja krzyżowa",
+        steps_5_s: "Spójność i kontrola błędów",
+
+        dir_buy: "KUPNO",
+        dir_sell: "SPRZEDAŻ",
+        k_conf: "PEWNOŚĆ",
+        k_acc: "DOKŁADNOŚĆ",
+        k_market: "RYNEK",
+        k_strength: "SIŁA",
+        k_volume: "WOLUMEN",
+        k_time: "CZAS",
+        k_valid: "WAŻNE DO",
+        v_strength_high: "Silna",
+        v_strength_medium: "Średnia",
+        v_vol_low: "Niski",
+        v_vol_medium: "Średni",
+        v_vol_high: "Wysoki",
+        v_market_otc: "OTC",
+        v_dash: "—",
+        btn_repeat: "Powtórz",
+        btn_reset: "Resetuj",
+
+        faq_title: "FAQ",
+        faq_q1: "Co to jest sygnał AI?",
+        faq_a1: "Sygnał generowany przez sztuczną inteligencję na podstawie analizy rynku.",
+        faq_q2: "",
+        faq_a2: "",
+        faq_q3: "Co to jest czas wygaśnięcia?",
+        faq_a3: "Moment, w którym transakcja zostaje automatycznie zamknięta.",
+        faq_q4: "Czym różnią się modele?",
+        faq_a4: "Modele różnią się wydajnością i mocą obliczeniową.",
+        faq_q5: "Czy sygnały są dokładne?",
+        faq_a5: "Sygnały są agregowane z wielu rynków dla większej stabilności.",
+
+        cp_tab_all: "Wszystkie",
+        cp_tab_forex: "Forex",
+        cp_tab_crypto: "Krypto",
+        cp_tab_otc: "OTC",
+        cp_title_all: "Wszystkie",
+        cp_title_fiat: "Forex",
+        cp_title_crypto: "Krypto",
+        cp_title_otc: "OTC",
+        cp_title_fav: "Ulubione",
+        cp_title_search: "Szukaj",
+        cp_search_ph: "Szukaj",
+        cp_fav_only_title: "Tylko ulubione",
+        cp_empty: "Nic nie znaleziono",
+
+        ex_title: "Czas wygaśnięcia",
+        md_title: "Model AI",
+        md_v1: "NeuralEdge v2.0",
+        md_v2: "NeuralEdge v2.0",
+        md_vip_note: "",
+
+        vip_sheet_title: "Uzyskaj dostęp VIP",
+        vip_close_aria: "Zamknij",
+        vip_hero_badge: "Ekskluzywny dostęp",
+        vip_hero_h4: "Większa dokładność. Więcej rynków.",
+        vip_hero_sub: "VIP odblokowuje zaawansowany model i priorytetowe sygnały.",
+        vip_compare_free: "Podstawowy",
+        vip_compare_vip: "VIP",
+        vip_h3: "Co daje VIP",
+        vip_feat_1_t: "+ do 12% ↑ dokładności",
+        vip_feat_1_s: "dzięki ansamblom.",
+        vip_feat_2_t: "Dostawa priorytetowa",
+        vip_feat_2_s: "VIP otrzymuje sygnał jako pierwszy.",
+        vip_feat_3_t: "Przewodniki ryzyka",
+        vip_feat_3_s: "adaptacyjna wielkość pod zmienność.",
+        vip_feat_4_t: "Rozszerzone rynki",
+        vip_feat_4_s: "pakiety akcji, indeksów i krypto.",
+        vip_how_h4: "Jak uzyskać VIP",
+        vip_how_p: "Handluj na ComfortTrade. VIP przyznawany jest automatycznie za obrót.",
+    },
+
+    // ===== EN =====
+    en: {
+        app_title: "Fast_Trade AI",
+        lang_select_aria: "Select language",
+        hero_title: "Trade with AI",
+        hero_sub: "Smart signals for profitable trading",
+        header_become_vip: "",
+        field_pair_label: "Currency pair",
+        field_pair_ph: "Choose pair",
+        field_expiry_label: "Expiry time",
+        field_expiry_ph: "Choose time",
+        field_model_label: "AI model",
+        field_model_ph: "Choose model",
+        btn_get_signal: "Get signal",
+
+        signal_title: "Signal",
+        signal_model_prefix: "Model:",
+        steps_1_t: "Technical screening",
+        steps_1_s: "Indicators, levels, volatility",
+        steps_2_t: "Pattern recognition",
+        steps_2_s: "Trends, figures, candles",
+        steps_3_t: "Mathematical modeling",
+        steps_3_s: "Probabilities & risk management",
+        steps_4_t: "Signal generation",
+        steps_4_s: "Aggregation & normalization",
+        steps_5_t: "Cross-validation",
+        steps_5_s: "Consistency & error control",
+
+        dir_buy: "BUY",
+        dir_sell: "SELL",
+        k_conf: "CONFIDENCE",
+        k_acc: "ACCURACY",
+        k_market: "MARKET",
+        k_strength: "STRENGTH",
+        k_volume: "VOLUME",
+        k_time: "TIME",
+        k_valid: "VALID UNTIL",
+        v_strength_high: "Strong",
+        v_strength_medium: "Medium",
+        v_vol_low: "Low",
+        v_vol_medium: "Medium",
+        v_vol_high: "High",
+        v_market_otc: "OTC",
+        v_dash: "—",
+        btn_repeat: "Repeat",
+        btn_reset: "Reset",
+
+        faq_title: "FAQ",
+        faq_q1: "What is an AI signal?",
+        faq_a1: "An AI signal is generated by artificial intelligence based on market analysis.",
+        faq_q2: "",
+        faq_a2: "",
+        faq_q3: "What is expiry time?",
+        faq_a3: "The moment when a trade closes automatically. Choose what fits your strategy.",
+        faq_q4: "How do models differ?",
+        faq_a4: "Models differ in performance and compute — expect different signals.",
+        faq_q5: "Are signals accurate?",
+        faq_a5: "Signals are aggregated across many markets and venues to increase robustness.",
+
+        cp_tab_all: "All",
+        cp_tab_forex: "Forex",
+        cp_tab_crypto: "Crypto",
+        cp_tab_otc: "OTC",
+        cp_title_all: "All",
+        cp_title_fiat: "Forex",
+        cp_title_crypto: "Crypto",
+        cp_title_otc: "OTC",
+        cp_title_fav: "Favorites",
+        cp_title_search: "Search",
+        cp_search_ph: "Search",
+        cp_fav_only_title: "Favorites only",
+        cp_empty: "Nothing found",
+
+        ex_title: "Expiry time",
+        md_title: "AI model",
+        md_v1: "NeuralEdge v2.0",
+        md_v2: "NeuralEdge v2.0",
+        md_vip_note: "",
+
+        vip_sheet_title: "Get VIP access",
+        vip_close_aria: "Close",
+        vip_hero_badge: "Exclusive access",
+        vip_hero_h4: "More accuracy. More markets. Less risk.",
+        vip_hero_sub: "VIP unlocks advanced model, priority signals and risk tools.",
+        vip_compare_free: "Basic",
+        vip_compare_vip: "VIP",
+        vip_h3: "What VIP gives",
+        vip_feat_1_t: "+ up to 12% ↑ accuracy",
+        vip_feat_1_s: "via ensembles & probability calibration.",
+        vip_feat_2_t: "Priority delivery",
+        vip_feat_2_s: "VIP gets the signal first.",
+        vip_feat_3_t: "Risk guides",
+        vip_feat_3_s: "adaptive lot/expiry vs volatility.",
+        vip_feat_4_t: "Extended markets",
+        vip_feat_4_s: "packages for stocks, indices, crypto.",
+        vip_how_h4: "How to get VIP",
+        vip_how_p: "Keep trading on ComfortTrade. VIP is granted automatically based on your turnover.",
+    },
 };
 
 function getLangFromURL() {
@@ -615,10 +615,10 @@ function getLangFromURL() {
 }
 
 const URL_LANG = getLangFromURL();
-let CURRENT_LANG = URL_LANG || localStorage.getItem(LANG_KEY) || "pl";
+let CURRENT_LANG = URL_LANG || localStorage.getItem(LANG_KEY) || "uk";
 
 function t(key) {
-    const L = I18N[CURRENT_LANG] || I18N.pl;
+    const L = I18N[CURRENT_LANG] || I18N.uk;
     return (L && key.split(".").reduce((o,k)=>o?.[k], L)) ?? I18N.en?.[key] ?? "";
 }
 
@@ -706,7 +706,6 @@ function applyI18nToDOM() {
         }
     });
 
-    // pair popup labels
     document.getElementById("cpSearch")?.setAttribute("placeholder", t("cp_search_ph"));
     document.getElementById("cpFavOnly")?.setAttribute("title", t("cp_fav_only_title"));
 
@@ -733,7 +732,6 @@ function applyI18nToDOM() {
     document.querySelector(".vip-how h4")?.replaceChildren(t("vip_how_h4"));
     document.querySelector(".vip-how .vip-how-text")?.replaceChildren(t("vip_how_p"));
 
-    // rerender pair popup tabs so titles update
     if (window.CurrencyPairPopup && window.CurrencyPairPopup.renderTabs) {
         window.CurrencyPairPopup.renderTabs();
     }
@@ -791,7 +789,7 @@ document.addEventListener("click", (e) => {
 });
 
 renderLangMenu();
-setCurrentLang(localStorage.getItem(LANG_KEY) || "pl");
+setCurrentLang(URL_LANG || localStorage.getItem(LANG_KEY) || "uk");
 
 // =============================
 // Direction icons (inline SVG)
@@ -836,7 +834,6 @@ ensureDefaultModel();
 // Currency Pair Popup (ComfortTrade list)
 // ===============================
 (function(){
-    // Формат: { id, name, type: "OTC"|"REAL", cat: "forex"|"crypto"|"index" }
     const ASSETS = [
         // ===== FOREX OTC =====
         {id:"EURUSD_OTC", name:"EUR/USD OTC", type:"OTC", cat:"forex"},
