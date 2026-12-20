@@ -605,7 +605,17 @@ const I18N = {
     },
 };
 
-let CURRENT_LANG = (localStorage.getItem(LANG_KEY) || "pl");
+function getLangFromURL() {
+    try {
+        const params = new URLSearchParams(window.location.search);
+        const l = params.get("lang");
+        if (l && SUP_LANGS.some(x => x.code === l)) return l;
+    } catch (_) {}
+    return null;
+}
+
+const URL_LANG = getLangFromURL();
+let CURRENT_LANG = URL_LANG || localStorage.getItem(LANG_KEY) || "pl";
 
 function t(key) {
     const L = I18N[CURRENT_LANG] || I18N.pl;
