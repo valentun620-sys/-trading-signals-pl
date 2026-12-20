@@ -918,6 +918,12 @@ ensureDefaultModel();
     const favOnlyBtn  = document.getElementById("cpFavOnly");
     const tabsHost    = document.getElementById("cpTabs");
 
+    // Вихідні: субота (6) або неділя (0) — REAL пари недоступні (як на ComfortTrade)
+    function isWeekend() {
+        const d = new Date().getDay();
+        return d === 0 || d === 6;
+    }
+
     function open(){ overlay.setAttribute("aria-hidden","false"); document.body.style.overflow="hidden"; render(); }
     function close(){ overlay.setAttribute("aria-hidden","true"); document.body.style.overflow=""; }
 
@@ -955,15 +961,22 @@ ensureDefaultModel();
 
         if (leftTitle) leftTitle.textContent = titleText;
 
-        list.innerHTML = raw.map(it => `
-      <div class="cp-item" data-id="${it.id}">
+        const weekend = isWeekend();
+
+        list.innerHTML = raw.map(it => {
+            const isReal = it.type === "REAL";
+            const disabled = weekend && isReal;
+            const marketLabel = disabled ? "N/A" : (it.type || "");
+            return `
+      <div class="cp-item ${disabled ? "is-disabled" : ""}" data-id="${it.id}" ${disabled ? 'data-disabled="1"' : ""}>
         <div class="cp-title">
           <img class="cp-star" data-star data-id="${it.id}" src="images/icons/StarFilled.svg" alt="★" style="opacity:${favSet.has(it.id)?1:.25}" />
           <div class="cp-name">${it.name}</div>
         </div>
-        <div class="cp-market">${it.type || ""}</div>
+        <div class="cp-market">${marketLabel}</div>
       </div>
-    `).join("") || `<div style="padding:24px;color:var(--cp-muted);">${t("cp_empty")}</div>`;
+    `;
+        }).join("") || `<div style="padding:24px;color:var(--cp-muted);">${t("cp_empty")}</div>`;
 
         list.querySelectorAll("[data-star]").forEach(btn=>{
             btn.addEventListener("click", (e)=>{
@@ -977,6 +990,7 @@ ensureDefaultModel();
 
         list.querySelectorAll(".cp-item").forEach(row=>{
             row.addEventListener("click", ()=>{
+                if (row.dataset.disabled === "1") return;
                 const id = row.dataset.id;
                 const item = ASSETS.find(x=>x.id===id);
                 if (!item) return;
