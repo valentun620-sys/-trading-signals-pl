@@ -918,7 +918,6 @@ ensureDefaultModel();
     const favOnlyBtn  = document.getElementById("cpFavOnly");
     const tabsHost    = document.getElementById("cpTabs");
 
-    // Вихідні: субота (6) або неділя (0) — REAL пари недоступні (як на ComfortTrade)
     function isWeekend() {
         const d = new Date().getDay();
         return d === 0 || d === 6;
