@@ -944,3 +944,189 @@ body.analysis-open .wave-loader{opacity:0;transform:scale(.96)}
     70%  { box-shadow: 0 0 0 12px rgba(59, 130, 246, 0); }
     100% { box-shadow: 0 0 0 0 rgba(59, 130, 246, 0); }
 }
+/* =============================
+   Modern UI (ComfortTrade style)
+   ============================= */
+
+/* Головний контейнер */
+body {
+    background:
+        radial-gradient(1200px 600px at 20% 0%, rgba(59, 130, 246, 0.12), transparent 60%),
+        radial-gradient(1000px 500px at 80% 100%, rgba(139, 92, 246, 0.10), transparent 60%),
+        linear-gradient(180deg, #040a17 0%, #0b1628 100%) !important;
+    background-attachment: fixed !important;
+    color: #e6f0ff !important;
+    font-family: 'Inter', 'Segoe UI', system-ui, sans-serif !important;
+}
+
+/* Заголовок */
+.main-heading h1 {
+    font-size: 32px !important;
+    font-weight: 800 !important;
+    letter-spacing: -0.5px !important;
+    background: linear-gradient(90deg, #ffffff 0%, #7fb3ff 60%, #4ade80 100%) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    background-clip: text !important;
+    margin-bottom: 6px !important;
+}
+
+.main-heading p {
+    color: #8fa9c9 !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+}
+
+/* Скляна картка */
+.glass-card, .glass-signal {
+    background: linear-gradient(180deg, rgba(18, 32, 58, 0.75) 0%, rgba(11, 22, 40, 0.85) 100%) !important;
+    border: 1px solid rgba(80, 160, 255, 0.18) !important;
+    border-radius: 20px !important;
+    box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.45),
+        inset 0 1px 0 rgba(255, 255, 255, 0.06) !important;
+    backdrop-filter: blur(14px) !important;
+    padding: 18px !important;
+}
+
+/* Поля вводу */
+.field-block label {
+    color: #8fa9c9 !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.04em !important;
+    text-transform: uppercase !important;
+    margin-bottom: 6px !important;
+    display: block !important;
+}
+
+.field-block input {
+    background: rgba(10, 20, 38, 0.85) !important;
+    border: 1px solid rgba(80, 160, 255, 0.18) !important;
+    border-radius: 12px !important;
+    color: #e6f0ff !important;
+    font-size: 15px !important;
+    font-weight: 600 !important;
+    padding: 14px 16px !important;
+    transition: all .2s ease !important;
+}
+
+.field-block input:focus {
+    border-color: #3b82f6 !important;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2) !important;
+    outline: none !important;
+}
+
+.field-block input::placeholder {
+    color: #4a6082 !important;
+}
+
+/* Кнопка «Отримати сигнал» */
+#getSignalBtn {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%) !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 14px !important;
+    padding: 16px !important;
+    font-size: 15px !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.03em !important;
+    text-transform: uppercase !important;
+    cursor: pointer !important;
+    box-shadow: 0 10px 30px rgba(16, 185, 129, 0.35) !important;
+    transition: all .2s ease !important;
+    margin-top: 8px !important;
+}
+
+#getSignalBtn:hover:not(:disabled) {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 14px 40px rgba(16, 185, 129, 0.5) !important;
+}
+
+#getSignalBtn:disabled {
+    background: linear-gradient(135deg, #1e3a63 0%, #16294a 100%) !important;
+    color: #5a7396 !important;
+    box-shadow: none !important;
+    cursor: not-allowed !important;
+}
+
+/* Пульсація, коли активна */
+#getSignalBtn.active {
+    animation: pulse 2s ease-in-out infinite;
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.5), 0 10px 30px rgba(16, 185, 129, 0.35) !important;
+}
+
+@keyframes pulse {
+    0%   { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.5), 0 10px 30px rgba(16, 185, 129, 0.35); }
+    70%  { box-shadow: 0 0 0 14px rgba(16, 185, 129, 0), 0 10px 30px rgba(16, 185, 129, 0.35); }
+    100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0), 0 10px 30px rgba(16, 185, 129, 0.35); }
+}
+
+/* Заголовок сигналу */
+.signal-top {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    margin-bottom: 12px !important;
+}
+
+.signal-title span {
+    color: #e6f0ff !important;
+    font-weight: 700 !important;
+    font-size: 15px !important;
+    letter-spacing: 0.02em !important;
+}
+
+.signal-model {
+    color: #6c8bb4 !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+}
+
+/* Хвиля-лоадер */
+.wave-loader {
+    filter: drop-shadow(0 0 10px rgba(59, 130, 246, 0.6)) !important;
+}
+
+/* Плавна поява карток */
+.glass-card, .glass-signal, .faq-section {
+    animation: fadeInUp 0.6s ease-out both;
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* FAQ — сучасніше */
+.faq-item {
+    background: rgba(18, 32, 58, 0.6) !important;
+    border: 1px solid rgba(80, 160, 255, 0.12) !important;
+    border-radius: 14px !important;
+    margin-bottom: 10px !important;
+    overflow: hidden !important;
+    transition: all .2s ease !important;
+}
+
+.faq-item:hover {
+    border-color: rgba(80, 160, 255, 0.3) !important;
+}
+
+.faq-question {
+    background: transparent !important;
+    color: #e6f0ff !important;
+    font-weight: 600 !important;
+    font-size: 14px !important;
+    padding: 16px 18px !important;
+    border: none !important;
+    width: 100% !important;
+    text-align: left !important;
+    cursor: pointer !important;
+}
+
+.faq-answer {
+    color: #8fa9c9 !important;
+    font-size: 13px !important;
+    padding: 0 18px 16px 18px !important;
+    line-height: 1.6 !important;
+}
