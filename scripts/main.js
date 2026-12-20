@@ -935,13 +935,11 @@ ensureDefaultModel();
     }
 
     function getPoolByTab() {
-            function getPoolByTab() {
         if (currentTab === "all")    return ASSETS.slice();
         if (currentTab === "forex")  return ASSETS.filter(a => a.cat === "forex" && a.type === "REAL");
         if (currentTab === "crypto") return ASSETS.filter(a => a.cat === "crypto");
         if (currentTab === "otc")    return ASSETS.filter(a => a.type === "OTC");
         return ASSETS.slice();
-    }
     }
 
     function render(){
