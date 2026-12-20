@@ -1255,3 +1255,21 @@ function resetSigSteps(){ _sigSteps.forEach(el=>el.classList.remove("is-done","i
 document.addEventListener("DOMContentLoaded", () => {
     applyI18nToDOM();
 });
+// =============================
+// Snowflakes
+// =============================
+(function(){
+    const COUNT = 25;
+    const container = document.body;
+    const symbols = ["❄", "❅", "❆"];
+    for (let i = 0; i < COUNT; i++) {
+        const s = document.createElement("div");
+        s.className = "snowflake";
+        s.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+        s.style.left = Math.random() * 100 + "vw";
+        s.style.fontSize = (8 + Math.random() * 12) + "px";
+        s.style.animationDuration = (6 + Math.random() * 8) + "s";
+        s.style.animationDelay = (Math.random() * 5) + "s";
+        container.appendChild(s);
+    }
+})();
