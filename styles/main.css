@@ -1052,3 +1052,25 @@ body {
     0%, 100% { filter: drop-shadow(0 0 4px rgba(255,255,255,0.4)); transform: scale(1); }
     50%      { filter: drop-shadow(0 0 10px rgba(255,255,255,0.9)); transform: scale(1.15); }
 }
+/* =============================
+   Weekend: REAL pairs disabled (N/A)
+   ============================= */
+.cp-item.is-disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+.cp-item.is-disabled .cp-name {
+    color: #6c8bb4 !important;
+}
+
+.cp-item.is-disabled .cp-market {
+    color: #6c8bb4 !important;
+    background: rgba(108, 139, 180, 0.1) !important;
+}
+
+.cp-item.is-disabled .cp-star {
+    opacity: 0.2 !important;
+    pointer-events: none;
+}
