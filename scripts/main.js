@@ -210,7 +210,7 @@ const langCode = document.getElementById("langCode");
 const I18N = {
     // ===== UK =====
     uk: {
-        app_title: "Fast_Trade AI",
+        app_title: "ZariX_Trade AI",
         lang_select_aria: "Виберіть мову",
         hero_title: "Торгуй з AI",
         hero_sub: "Розумні сигнали для прибуткової торгівлі",
@@ -309,7 +309,7 @@ const I18N = {
 
     // ===== RU =====
     ru: {
-        app_title: "Fast_Trade AI",
+        app_title: "ZariX_Trade AI",
         lang_select_aria: "Выберите язык",
         hero_title: "Торгуй с AI",
         hero_sub: "Умные сигналы для прибыльной торговли",
@@ -408,7 +408,7 @@ const I18N = {
 
     // ===== PL =====
     pl: {
-        app_title: "Fast_Trade AI",
+        app_title: "ZariX_Trade AI",
         lang_select_aria: "Wybierz język",
         hero_title: "Handluj z AI",
         hero_sub: "Inteligentne sygnały dla zyskownego handlu",
@@ -507,7 +507,7 @@ const I18N = {
 
     // ===== EN =====
     en: {
-        app_title: "Fast_Trade AI",
+        app_title: "ZariX_Trade AI",
         lang_select_aria: "Select language",
         hero_title: "Trade with AI",
         hero_sub: "Smart signals for profitable trading",
