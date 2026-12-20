@@ -1130,3 +1130,9 @@ body {
     padding: 0 18px 16px 18px !important;
     line-height: 1.6 !important;
 }
+#getSignalBtn::before {
+    content: "⚡";
+    margin-right: 8px;
+    font-size: 18px;
+    filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.6));
+}
