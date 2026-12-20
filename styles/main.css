@@ -1136,3 +1136,21 @@ body {
     font-size: 18px;
     filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.6));
 }
+/* =============================
+   Snowflakes
+   ============================= */
+.snowflake {
+    position: fixed;
+    top: -10px;
+    color: #ffffff;
+    opacity: 0.75;
+    pointer-events: none;
+    z-index: 1;
+    animation: fall linear infinite;
+    text-shadow: 0 0 6px rgba(255, 255, 255, 0.6);
+}
+
+@keyframes fall {
+    0%   { transform: translateY(-10px) rotate(0deg); opacity: 0.85; }
+    100% { transform: translateY(100vh) rotate(360deg); opacity: 0; }
+}
